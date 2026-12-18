@@ -1,0 +1,19 @@
+# Secrets: never commit (see CLAUDE.md rule 3)
+.env*
+!.env.example
+
+# Dependencies and builds
+node_modules/
+.next/
+out/
+build/
+
+# Vercel
+.vercel/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
